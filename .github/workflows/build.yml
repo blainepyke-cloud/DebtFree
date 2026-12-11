@@ -9,8 +9,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extract source code
-        run: unzip -o DebtFree_Android_v1.0.zip -x ".github/*"
-
+        run: run: unzip -o DebtFree_Android_v1.1.zip -x ".github/*"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
